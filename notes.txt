@@ -1,0 +1,7 @@
+| You want to change | Edit this                 |
+| ------------------ | ------------------------- |
+| Main media         | `data-src=""`             |
+| Media type         | `data-type="video/image"` |
+| Playlist thumbnail | `<img src="">`            |
+| Playlist group     | `data-playlist="..."`     |
+| Service link       | `data-service="..."`      |

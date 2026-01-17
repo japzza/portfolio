@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JapzOnline</title>
+
+  <!-- Icons -->
+  <link rel="icon" type="image/x-icon" href="icon/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="light">
+
+<header class="navbar animate-top">
+  <!-- LOGO -->
+  <a href="#home" class="logo"><img src="icon/favicon.png" alt="JapzOnline Logo"></a>
+
+  <!-- NAVIGATION -->
+ <div class="nav-right">
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HAMBURGER MENU -->
+<button class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+
+  <!-- THEME SWITCH -->
+<button id="themeToggle" class="theme-switch">
+  <span class="switch-circle"></span>
+</button>
+
+</header>
+
+
+
+<!-- HERO SECTION-->
+<section id="home" class="hero section">
+  <div class="hero-left animate-left">
+
+    <h2>Hi, I'm <span>JapzOnline</span></h2>
+    <h1 class="typing"><span class="static-im">I'm</span><span class="dynamic-text"></span></h1>
+
+    <br><br>
+    <div class="hero-bottom">
+      <a href="#services" class="btn">My Work</a>
+
+      <div class="socials">
+	<a href="https://www.linkedin.com/in/japzza/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+	<a href="https://www.m.me/imjapzza/" target="_blank" title="Messenger"><i class="fab fa-facebook-messenger"></i></a>
+	<!-- <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a> -->
+	<a href="mailto:johnpatrick.lapuz@yahoo.com" target="_blank" title="e-mail"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="hero-right animate-right">
+
+   <div class="datetime-bar" id="navDateTime">
+     <i class="fas fa-calendar-alt"></i>
+     <span class="date-text"></span>
+     <i class="fas fa-clock"></i>
+     <span class="time-text"></span>
+   </div>
+<br>
+
+    <div class="profile-pic">
+      <img src="profile.jpg" alt="Profile Photo">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT SECTION-->
+<section id="about" class="section animate-right about-section">
+    <h1>About Me</h1>
+
+  <div class="about-content">
+
+    <!-- Left Video -->
+    <div class="about-video">
+     <video src="videos/flash.mp4" autoplay loop muted playsinline></video>
+    </div>
+
+    <!-- Right Text -->
+    <div class="about-text">
+      <h3>Hey There! I'm <span>John Patrick Rupac</span></h3>
+      <p>
+        I am an Electronics Engineer and Public Servant with diverse experience as a Virtual Assistant, Graphics Designer, and Video Editor. I bring together technical expertise, administrative efficiency, and creative skills to support projects that require accuracy, organization, and visual impact. With a strong sense of responsibility and service, I aim to deliver reliable, high-quality work that contributes positively to both organizations and the community. 
+      </p>
+      <br>
+      <a href="#" class="btn">Download CV</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SERVICES SECTION -->
+<section id="services" class="section animate-bottom">
+  <h1>Services</h1>
+  <h2 style="text-align:center;">Check out my awesome projects!</h2><br>
+
+  <div class="services-grid">
+
+    <!-- VISIBLE SERVICES -->
+    <div class="service-card" data-service="video-edit">
+      <img src="thumbnail/video-edit-thumb-3.jpg">
+      <div class="service-overlay">
+        <h3>Video Edit</h3>
+        <p>Social media content, short films, publication.</p>
+        <span class="service-tag">Video</span>
+      </div>
+      <div class="service-view">View</div>
+    </div>
+
+    <div class="service-card" data-service="short-video">
+      <img src="thumbnail/short-edit-thumb-3.jpg">
+      <div class="service-overlay">
+        <h3>Short-Video Edit</h3>
+        <p>Advertisements, social media shorts and reels.</p>
+        <span class="service-tag">Visuals</span>
+      </div>
+      <div class="service-view">View</div>
+    </div>
+
+    <div class="service-card" data-service="graphics">
+      <img src="thumbnail/graphics-5.jpg">
+      <div class="service-overlay">
+        <h3>Graphics Design</h3>
+        <p>Social media content, IECs, posters.</p>
+        <span class="service-tag">Creative</span>
+      </div>
+      <div class="service-view">View</div>
+    </div>
+
+    <!-- HIDDEN SERVICES -->
+    <div class="service-card is-hidden" data-service="motion-graphics">
+        <img src="thumbnail/motion-thumb-1.jpg">
+        <div class="service-overlay">
+          <h3>Motion Graphics</h3>
+          <p>Presentation, ads, documentation.</p>
+          <span class="service-tag">Motion</span>
+        </div>
+        <div class="service-view">View</div>
+      </div>
+
+
+    <div class="service-card is-hidden" data-service="virtual">
+        <img src="thumbnail/virtual-3.jpg">
+        <div class="service-overlay">
+          <h3>Virtual Assistance</h3>
+          <p>e-mail accounts management, marketing services, data entry, audio & video transcription, graphic design, appointment setting, CRM.</p>
+          <span class="service-tag">Support</span>
+        </div>
+        <div class="service-view">View</div>
+      </div>
+
+
+    </div>
+
+  </div>
+
+  <!-- SEE MORE -->
+  <div class="see-more-wrapper">
+    <button id="seeMoreBtn" class="btn see-more-btn">See more</button>
+  </div>
+
+</section>
+
+
+
+<!-- EXPERIENCE SECTION-->
+<section id="experience" class="section animate-bottom"><h1>Work Experience</h1>
+
+  <div class="timeline">
+
+    <div class="timeline-item animate-bottom" >
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2024-Present</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Local Disaster Risk Reduction & Management Officer II</h3>
+        <h4>Local Government Unit of Dingalan</h4>
+        <p>
+          Worked on Planning and Research Section of DRRMO of the Municipality involving creation of disaster-related plans, conduct of programs and activities, IEC, data handling and coordination. Responsible on IEC, digital and visual generation.
+        </p>
+      </div>
+    </div>
+<br>
+
+ <div class="timeline-item animate-bottom">
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2023-2024</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Municipal Planning & Development Office Staff</h3>
+        <h4>Local Government Unit of Dingalan</h4>
+        <p>
+          Data Planning and Survey Section involving Data Generation and Management, Surveys and Research, Database Management, Information Dissemination. Responsible on IEC, digital and visual generation, creation of municipal-wide plans and feasibility studies, coordination with national agencies and stakeholders.
+        </p>
+      </div>
+    </div>
+<br>
+
+ <div class="timeline-item animate-bottom">
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2022-2023</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Head CBMS Area Supervisor</h3>
+        <h4>Philippine Statistics Authority</h4>
+        <p>
+          Successfully managed the data collection and processing teams for the CBMS 2022 rollout in the Municipality of Dingalan.
+        </p>
+      </div>
+    </div>
+<br>
+
+ <div class="timeline-item animate-bottom">
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2021-2022</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Engineer I</h3>
+        <h4>Department of Information and Communications Technology</h4>
+        <p>
+          Responsible on monitoring and creation of reports of all operational beneficiary sites of Free Wi-Fi for All Program in the Province. Provided technical assistance in procurement activities and coordination with LGU and NGA for the implementation of Free Wi-Fi for All Program. Tracked the status of the Memorandum of Agreement for each LGU and/or NGA. Conducted Acceptance Tests for the installed Free Wi-Fi sites. Processed Work Permits and other pertinent documents. Worked on survey and inspection of Sites  and report generation. Supported other programs for the engagement with beneficiaries in the province
+        </p>
+      </div>
+    </div>
+<br>
+
+ <div class="timeline-item animate-bottom">
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2021</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Biomedical Engineer</h3>
+        <h4>The Medical City Clark</h4>
+        <p>
+          Worked on troubleshooting, repair, calibration, and maintenance of medical equipment. Monitored installation, PMS and other activities performed by supplier. Issued reports on accomplished and under repair equipment and facilitates other paper works. Monitored supplies inventory and coordination with suppliers and contractors.
+        </p>
+      </div>
+    </div>
+<br>
+
+ <div class="timeline-item animate-bottom">
+      <div class="timeline-left">
+        <span class="timeline-dot"></span>
+        <span class="timeline-year">2019-2020</span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>Telecommunications Engineer</h3>
+        <h4>SMART BUILD IBS Department - AHD Advance Communications System Inc.</h4>
+        <p>
+          Responsible on end-to-end data testing and troubleshooting of transmission equipment under SMART projects. Monitored and updated site records of existing and rollout projects. Scheduled the deployment of CEN, FOC and DAS installation, Tx testing, Provisional Acceptance tests, site survey and permitting. Facilitated IBS antenna walktests. Created Tickets/Work orders of site access of activities
+        </p>
+      </div>
+    </div>
+<br>
+
+  </div>
+</section>
+
+
+<!-- EDUCATION SECTION-->
+<section id="education" class="section animate-bottom"><h1>Education</h1>
+ <div class="education-wrapper">
+
+    <!-- TOP BOX -->
+    <div class="education-box top-box">
+      <div class="edu-header">
+        <img src="icon/school.png" alt="School Icon" class="edu-icon">
+        <h1>Wesleyan University - Philippines</h1>
+      </div>
+      <p>2013 to 2018</p>
+    </div>
+
+    <!-- BOTTOM BOX -->
+    <div class="education-box bottom-box">
+      <h4>Bachelor of Science in Electronics Engineering</h4>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SKILLS SECTION-->
+<section id="skills" class="section animate-left">
+  <h1>Skills</h1>
+
+  <div class="skills-container">
+
+    <!-- LEFT SIDE -->
+    <div class="skills-left">
+      <h1>Technical & Soft Skills</h1>
+      <p>
+        I have a strong technical background that spans IT, telecommunications, administrative and digital tools. I also bring strong problem-solving and communication skills to every project. I am effective at identifying complex problems, analyzing possible solutions, and implementing practical and efficient outcomes.
+      </p>
+
+      <h4>Tools & Software:</h4>
+	<div class="tool-logos">
+ 	<img src="logo/adobeps.png" alt="Adobe Photoshop" title="Adobe Photoshop">
+	<img src="logo/canva.png" alt="Canva" title="Canva">
+	<img src="logo/adobeae.png" alt="Adobe After Effects" title="Adobe After Effects">
+	<img src="logo/powerdirector.svg" alt="PowerDirector" title="PowerDirector">
+	<img src="logo/microsoft.png" alt="Microsoft Office" title="Microsoft Office">	
+	<img src="logo/google.png" alt="Google Apps" title="Google Apps">
+	<img src="logo/clickup.png" alt="Clickup" title="Clickup">
+	<img src="logo/autocad.png" alt="AutoCAD" title="AutoCAD">
+	<img src="logo/earth.png" alt="Google Earth Pro" title="Google Earth Pro">
+	<img src="logo/qgis.png" alt="QGIS" title="QGIS">
+	<img src="logo/packettracer.png" alt="Packet Tracer" title="Packet Tracer">
+	<img src="logo/arduino.png" alt="Arduino" title="Arduino">
+	<img src="logo/html5.png" alt="HTML5" title="HTML5">
+	<img src="logo/css3.png" alt="CSS3" title="CSS3">
+	<img src="logo/javascript.png" alt="JavaScript" title="JavaScript">
+	</div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="skills-right">
+
+      <div class="skill">
+        <span>Graphics Design</span>
+        <span class="percent">95%</span>
+        <div class="bar">
+          <div class="fill orange" data-width="95"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Video Editing</span>
+        <span class="percent">90%</span>
+        <div class="bar">
+          <div class="fill blue" data-width="90"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Digital Administrative Tools</span>
+        <span class="percent">95%</span>
+        <div class="bar">
+          <div class="fill cyan" data-width="95"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Geospatial Software</span>
+        <span class="percent">80%</span>
+        <div class="bar">
+          <div class="fill yellow" data-width="80"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Telecommunications and Computer Networking</span>
+        <span class="percent">85%</span>
+        <div class="bar">
+          <div class="fill green" data-width="85"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Web Development</span>
+        <span class="percent">60%</span>
+        <div class="bar">
+          <div class="fill purple" data-width="60"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Supervisory Management</span>
+        <span class="percent">87%</span>
+        <div class="bar">
+          <div class="fill cyan" data-width="87"></div>
+        </div>
+      </div>
+
+     <div class="skill">
+        <span>Strategic Planning</span>
+        <span class="percent">90%</span>
+        <div class="bar">
+          <div class="fill orange" data-width="90"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section animate-left">
+  <h1>Contact</h1>
+ 	<h2 style="text-align:center;">Let's work.</h2>
+ 	<p style="text-align:center;">
+		Have a project in mind or just want to say hi? Feel free to reach out.<br>
+I'm always open to discussing new ideas and opportunities.
+	</p>
+  <div class="contact-icons">
+	<a href="https://www.linkedin.com/in/japzza/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+	<a href="https://www.m.me/imjapzza/" target="_blank" title="Messenger"><i class="fab fa-facebook-messenger"></i></a>
+	<!-- <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a> -->
+	<a href="mailto:johnpatrick.lapuz@yahoo.com" target="_blank" title="e-mail"><i class="fas fa-envelope"></i></a>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p>Copyright © 2026 All Rights Reserved.</p>
+</footer>
+
+
+<!-- FOOTER -->
+<button id="chatToggle">
+  <img src="icon/chatbot.png" alt="Chat" style="width:35px;height:35px;">
+</button>
+
+
+<!-- CHATBOT -->
+<div id="chatbot">
+  <div class="chat-header">
+    Japz Assistant
+    <span id="chatClose">✕</span>
+  </div>
+
+  <div class="chat-faq">
+    <button data-faq="What country do you work in?">Location</button>
+    <button data-faq="Do you edit videos?">Video Editing</button>
+    <button data-faq="Are you open available?">Available?</button>
+    <button data-faq="How can I contact you?">Contact</button>
+  </div>
+
+  <div id="chatBody"></div>
+
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Type a message..." />
+    <button id="chatSend">Send</button>
+  </div>
+</div>
+
+
+<!-- SERVICES POP-UP WINDOW -->
+<div id="mediaModal" class="media-modal">
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+
+    <!-- LEFT -->
+    <div class="modal-media">
+      <video id="modalVideo" controls></video>
+      <img id="modalImage" style="display:none;">
+    </div>
+
+    <!-- RIGHT -->
+    <div class="modal-info">
+      <h2 id="modalTitle">My Projects</h2>
+      <p id="modalDesc"></p>
+
+      <!-- PLAYLIST -->
+ <div class="playlist">
+
+  <!-- VIDEO EDIT PLAYLIST -->
+  <div class="playlist-group" data-playlist="video-edit">
+
+    <button class="playlist-item active"
+            data-src="videos/video-edit-1.mp4">
+     	    <img src="thumbnail/video-edit-thumb-1.jpg">
+      	    Music Videos
+    </button>
+
+    <button class="playlist-item"
+        data-src="https://youtu.be/kPN8y8MyYGw">
+        <img src="thumbnail/video-edit-thumb-2.jpg">
+        Movie Trailer Sample 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="https://youtu.be/9uuMp3T5_eI">
+     	    <img src="thumbnail/video-edit-thumb-3.jpg">
+      	    Movie Trailer Sample 2
+    </button>
+
+  </div>
+
+  <!-- SHORT VIDEO PLAYLIST -->
+  <div class="playlist-group" data-playlist="short-video">
+
+    <button class="playlist-item active"
+            data-src="https://www.facebook.com/KibEquipment/videos/1242784847440851">
+     	    <img src="thumbnail/short-edit-thumb-1.jpg">
+     	    Reels Advertisements Sample 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="https://www.facebook.com/reel/429980599786608">
+   	    <img src="thumbnail/short-edit-thumb-2.jpg">
+    	    Reels Advertisements Sample 2
+    </button>
+
+    <button class="playlist-item"
+            data-src="https://www.facebook.com/reel/879657377710165">
+   	    <img src="thumbnail/short-edit-thumb-3.jpg">
+      	    Sports Video
+    </button>
+
+  </div>
+
+
+  <!-- GRAPHICS PLAYLIST -->
+  <div class="playlist-group" data-playlist="graphics">
+
+    <button class="playlist-item active"
+            data-src="thumbnail/graphics-1.png">
+   	    <img src="thumbnail/graphics-1.png">
+  	    Publications
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-2.jpg">
+ 	    <img src="thumbnail/graphics-2.jpg">
+ 	    Merch Mockups
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-3.jpg">
+    	    <img src="thumbnail/graphics-3.jpg">
+   	    Book Cover Sample 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-4.jpg">
+   	    <img src="thumbnail/graphics-4.jpg">
+  	    Book Cover Sample 2
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-5.jpg">
+   	    <img src="thumbnail/graphics-5.jpg">
+  	    Posters
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-6.jpg">
+  	    <img src="thumbnail/graphics-6.jpg">
+  	    Flyers
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-7.jpg">
+   	   <img src="thumbnail/graphics-7.jpg">
+  	    Photo Manipulation Sample 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-8.jpg">
+  	    <img src="thumbnail/graphics-8.jpg">
+  	    Photo Manipulation Sample 2
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-9.jpg">
+  	    <img src="thumbnail/graphics-9.jpg">
+  	    Tarpaulin Layout
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/graphics-10.jpg">
+  	    <img src="thumbnail/graphics-10.jpg">
+ 	    Website Layout Elements
+    </button>
+
+  </div>
+
+  <!-- MOTION GRAPHICS PLAYLIST -->
+  <div class="playlist-group" data-playlist="motion-graphics">
+
+    <button class="playlist-item active"
+            data-src="videos/motion-1.mp4">
+    	    <img src="thumbnail/motion-thumb-1.jpg">
+  	    Audio Visual Presentations
+    </button>
+
+    <button class="playlist-item"
+            data-src="videos/motion-2.mp4">
+   	    <img src="thumbnail/motion-thumb-2.jpg">
+ 	    Event Backdrop Sample 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="videos/motion-3.mp4">
+  	    <img src="thumbnail/motion-thumb-3.jpg">
+  	    Event Backdrop Sample 2
+    </button>
+
+  </div>
+
+  <!-- VIRTUAL ASSISTANCE PLAYLIST -->
+  <div class="playlist-group" data-playlist="virtual">
+
+    <button class="playlist-item active"
+            data-src="videos/virtual-3.mp4">
+    	    <img src="thumbnail/virtual-3.jpg">
+  	    Virtual assistance
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/virtual-1.jpg">
+   	    <img src="thumbnail/virtual-1.jpg">
+ 	    Certification 1
+    </button>
+
+    <button class="playlist-item"
+            data-src="thumbnail/virtual-2.jpg">
+   	    <img src="thumbnail/virtual-2.jpg">
+ 	    Certification 2
+    </button>
+
+  </div>
+
+
+   </div>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
